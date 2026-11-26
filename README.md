@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-dup-evidence-graph.png" alt="dup-evidence-graph — Machine-Checked Claim to Pack Graph" width="880" />
+  </a>
+</p>
+
 # DUP Evidence Graph
 
 [![ci](https://github.com/Gruver87/dup-evidence-graph/actions/workflows/ci.yml/badge.svg)](https://github.com/Gruver87/dup-evidence-graph/actions/workflows/ci.yml)
