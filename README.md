@@ -47,6 +47,8 @@ Dashboard: [`docs/assets/e2e-ecosystem-2026-11-17.png`](docs/assets/e2e-ecosyste
 | `l1_pin` | `Absolute_Blockchain_Ultimate` | [`dup-protocol`](https://github.com/Gruver87/dup-protocol) |
 | `l1_exp` | `Absolute_Blockchain_Experimental` | [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) |
 
+Related (separate product — content seal, not a claim↔ops pack on this graph yet): [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack).
+
 ## Quick demo (fixtures — no Desktop)
 
 ```bash
