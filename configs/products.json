@@ -67,12 +67,28 @@
         "json_globs": ["docs/EVIDENCE_MATRIX.md"]
       },
       "claims": ["lab", "mesh_probe"]
+    },
+    {
+      "id": "proofpack",
+      "name": "DUP ProofPack",
+      "repo": "Gruver87/dup-proofpack",
+      "default_root": "../dup-proofpack",
+      "family": "seal",
+      "scan": {
+        "run_dirs": [],
+        "json_globs": ["CHANGELOG.md", "docs/PEERS.md"]
+      },
+      "claims": []
     }
   ],
   "boundaries": [
     { "from_family": "radar", "to_family": "l1", "rule": "forbid_claim_transfer" },
     { "from_family": "l1", "to_family": "radar", "rule": "forbid_claim_transfer" },
     { "from_family": "bot", "to_family": "radar", "rule": "forbid_claim_transfer" },
-    { "from_family": "bot", "to_family": "l1", "rule": "forbid_claim_transfer" }
+    { "from_family": "bot", "to_family": "l1", "rule": "forbid_claim_transfer" },
+    { "from_family": "seal", "to_family": "l1", "rule": "forbid_claim_transfer" },
+    { "from_family": "seal", "to_family": "radar", "rule": "forbid_claim_transfer" },
+    { "from_family": "l1", "to_family": "seal", "rule": "forbid_claim_transfer" },
+    { "from_family": "radar", "to_family": "seal", "rule": "forbid_claim_transfer" }
   ]
 }

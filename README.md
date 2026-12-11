@@ -46,8 +46,9 @@ Dashboard: [`docs/assets/e2e-ecosystem-2026-11-17.png`](docs/assets/e2e-ecosyste
 | `skills` | `dup-agent-skills` | [`dup-agent-skills`](https://github.com/Gruver87/dup-agent-skills) |
 | `l1_pin` | `Absolute_Blockchain_Ultimate` | [`dup-protocol`](https://github.com/Gruver87/dup-protocol) |
 | `l1_exp` | `Absolute_Blockchain_Experimental` | [`dup-protocol-experimental`](https://github.com/Gruver87/dup-protocol-experimental) |
+| `proofpack` | `dup-proofpack` | [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack) |
 
-Related (separate product — content seal, not a claim↔ops pack on this graph yet): [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack).
+`proofpack` is family `seal` — content integrity / optional L1 observation+inclusion. **Forbid claim transfer** to/from L1 and Radar (`included != finality != PASS`).
 
 ## Quick demo (fixtures — no Desktop)
 
